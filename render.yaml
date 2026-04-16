@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: riga-auto-options-webapp
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
